@@ -1,0 +1,100 @@
+h1{ background-color: aqua;
+  text-align: center;
+  font-family: 'Times New Roman', Times, serif;
+  margin-left:10px ;
+  padding: 10px;
+
+}
+body{
+  font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #ffffff;
+
+}
+.navbar{ 
+  background-color: #000;
+  padding: 0.8rem 0;
+  box-shadow: 2px 4px #000 ;
+
+
+}
+.navbar-container{
+  max-width: 1200px;
+  margin: 0 auto;
+  padding:20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.logo{
+  color: #ffffff;
+  font-size:30px;
+  font-weight: bold;
+  letter-spacing: 1px;
+
+}
+.nav-menu{
+  list-style: none;
+  display: flex;
+  gap: 30px;
+  
+  
+}
+.nav-menu li a {
+  color: #ffffff;
+  font-size: 15px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  padding: 8px 15px;
+  gap: 6px;
+  border-radius: 4px;
+  transition-duration: background 0.3s, color 0.3s;
+  }
+.nav-menu li a:hover {
+  background-color: red;
+  color: #000;
+
+}
+.container{
+    padding: 2rem;
+}
+.slider-wrapper{
+ position: relative;
+ margin-right: 20px;
+ }
+ .slider{
+     align-content: right;
+    display: flex;
+    aspect-ratio: 16/9;
+     overflow-x: auto;
+     scroll-snap-type: x mandatory;
+     scroll-behavior: smooth;
+     box-shadow: 0 24px 48px -12px #00000040 ;
+     border-radius:8px ;
+ }
+ .slider img{
+    flex: 1 0 100%;
+    scroll-snap-align: start;
+    object-fit: cover;
+    
+ }
+ .slider-nav{
+    display: flex;
+    column-gap: 16px;
+    position: absolute;
+    bottom: 20px;
+    left:50%;
+    transform: translatex(-50%);
+    z-index: 1;
+ }
+.slider-nav a{
+    height: 10px;
+    width: 10px;;
+    background-color: #fff;
+    opacity: 0.75;
+    transition: opacity ease 250ms;
+}
+.slider-nav a:hover{
+    opacity: 1;
+
+}
